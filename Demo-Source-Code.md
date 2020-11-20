@@ -10,9 +10,6 @@ class App extends React.Component {
         super(props);
 
         this.state = {
-            leftbottom: false,
-            rightbottom: false,
-            inmodal: false,
             modal: false
         };
     }
@@ -40,29 +37,27 @@ class App extends React.Component {
     }
 
     onLeftBottomClick = () => {
-        this.setState({
-            leftbottom: true
-        });
+        this.overlayLeftBottom.show();
     }
 
     onShowInModalClick = () => {
-        this.setState({inmodal: true});
+        this.overlayInModal.show();
     }
 
     render() {
         return <View style={{paddingTop: 200}}>
             <Button title="Show a Overlay" onPress={this.onOverlayShowClick}/>
             <Button title="Left Bottom" onPress={this.onLeftBottomClick}/>
-            <Button title="Right Bottom" onPress={() => this.setState({rightbottom: true})}/>
+            <Button title="Right Bottom" onPress={() => this.overlayRightBottom.show()}/>
             <Button title="Show in Modal" onPress={() => this.setState({modal: true})}/>
-            <Overlay visible={this.state.leftbottom} style={{left:0, bottom:0, width:160, backgroundColor:"#aaa"}}>
+            <Overlay ref={ele => this.overlayLeftBottom = ele} style={{left:0, bottom:0, width:160, backgroundColor:"#aaa"}}>
                 <View style={{paddingVertical:100}}>
-                    <Button title="Close" onPress={() => this.setState({leftbottom: false})}/>
+                    <Button title="Close" onPress={() => this.overlayLeftBottom.close()}/>
                 </View>
             </Overlay>
-            <Overlay visible={this.state.rightbottom} style={{right:0, bottom:0, width:160, backgroundColor:"yellow"}}>
+            <Overlay ref={ele => this.overlayRightBottom = ele} style={{right:0, bottom:0, width:160, backgroundColor:"yellow"}}>
                 <View style={{paddingVertical:100}}>
-                    <Button title="Close" onPress={() => this.setState({rightbottom: false})}/>
+                    <Button title="Close" onPress={() => this.overlayRightBottom.close()}/>
                 </View>
             </Overlay>
             <Modal visible={this.state.modal} transparent={true}>
@@ -70,8 +65,8 @@ class App extends React.Component {
                     <Text style={{textAlign:"center"}}>This is a Modal</Text>
                     <Button title="Show a Overlay" onPress={this.onShowInModalClick}/>
                     <Button title="Close Modal" onPress={() => this.setState({modal: false})}/>
-                    <Overlay visible={this.state.inmodal} style={{width:"50%", backgroundColor:"yellow", justifyContent:"center"}}>
-                        <Button title="Close" onPress={() => this.setState({inmodal: false})}/>
+                    <Overlay ref={ele => this.overlayInModal = ele} style={{width:"50%", backgroundColor:"yellow", justifyContent:"center"}}>
+                        <Button title="Close" onPress={() => this.overlayInModal.close()}/>
                     </Overlay>
                 </View>
             </Modal>
