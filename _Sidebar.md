@@ -2,7 +2,7 @@
 
 **[Overlay](https://github.com/caoyongfeng0214/rn-overlay)**
 
-**[Toast](https://github.com/caoyongfeng0214/rn-overlay)**
+**[Toast](https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast)**
 
 ---
 
