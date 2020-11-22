@@ -1,8 +1,6 @@
 Docs:
 [https://github.com/caoyongfeng0214/rn-overlay#installation](https://github.com/caoyongfeng0214/rn-overlay#installation)
 
-Source Code:
-
 ```js
 import React from 'react';
 // the Overlay is rn-overlay
