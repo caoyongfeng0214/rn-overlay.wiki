@@ -85,3 +85,7 @@ show a Toast.
 
 &emsp;&emsp;&emsp;&emsp;***position:*** `Toast.Position Enums`. the position of the toast. default value: `Toast.Position.Center`.
 
+&emsp;&emsp;&emsp;&emsp;***onShow:*** `Function`. callback function when the Toast shown.
+
+&emsp;&emsp;&emsp;&emsp;***onClose:*** `Function`. callback function when the Toast closed.
+
