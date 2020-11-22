@@ -1,4 +1,4 @@
-Docs:[https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast](https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast)
+Docs: [https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast](https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast)
 
 ```js
 import React from 'react';
