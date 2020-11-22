@@ -1,5 +1,7 @@
 Similar to [https://reactnative.dev/docs/toastandroid](https://reactnative.dev/docs/toastandroid).
 
+show a **Toast** on iOS and Android. 
+
 Demo:
 
 ![react-native-overlay Toast demo](https://user-images.githubusercontent.com/14923844/99892158-fae15300-2cac-11eb-9f54-7c0736498e1c.gif)
