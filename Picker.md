@@ -18,6 +18,9 @@ Demo:
 ### placeholderColor
 `String`. font color of placeholder.
 
+### value
+`String or Number`. value of the selected item.
+
 ### closeText
 `String`. text on [ CloseButton ]. default value: 'Close' .
 
