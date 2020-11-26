@@ -1,6 +1,6 @@
 **[Home](https://github.com/caoyongfeng0214/rn-overlay/wiki)**
 
-**[Overlay](https://github.com/caoyongfeng0214/rn-overlay)**
+**[Overlay](https://github.com/caoyongfeng0214/rn-overlay#usage)**
 
 **[Toast](https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast)**
 
