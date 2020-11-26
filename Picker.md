@@ -8,7 +8,8 @@ Demo:
 
 # Props
 
-### some styles: inputStyle、itemStyle、itemTextStyle、containerStyle、headStyle、closeTextStyle、confirmTextStyle、focusBoxBorderColor 。
+### some styles
+**inputStyle**、**itemStyle**、**itemTextStyle**、**containerStyle**、**headStyle**、**closeTextStyle**、**confirmTextStyle**、**focusBoxBorderColor** 。
 ![react native picker Style](https://user-images.githubusercontent.com/14923844/100315066-f7263700-2ff2-11eb-9a01-ae317620a415.png)
 
 ### placeholder
