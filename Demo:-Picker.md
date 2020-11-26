@@ -4,7 +4,7 @@ Picker component for React Native. (Android & iOS)
 
 ```js
 import React from 'react';
-import { View, Button, Text, Overlay } from 'react-native';
+import { View, Button, Text, Image, Overlay } from 'react-native';
 
 const Picker = Overlay.Picker;
 
@@ -14,7 +14,8 @@ class App extends React.Component {
 
         this.state = {
             v0: -1,
-            v1: 5
+            v1: 5,
+            v2: 2
         };
     }
 
@@ -33,13 +34,25 @@ class App extends React.Component {
             { label: 'Go', value: 10 }
         ];
 
+        let imgItems = [
+            { img: require('./g0.jpg'), value: 0 },
+            { img: require('./g1.jpg'), value: 1 },
+            { img: require('./g2.jpg'), value: 2 },
+            { img: require('./g3.jpg'), value: 3 },
+            { img: require('./g4.jpg'), value: 4 },
+            { img: require('./g5.jpg'), value: 5 },
+            { img: require('./g6.jpg'), value: 6 },
+            { img: require('./g7.jpg'), value: 7 },
+            { img: require('./g8.jpg'), value: 8 },
+            { img: require('./g9.jpg'), value: 9 }
+        ];
+
         return <View style={{paddingTop:88}}>
             <Text style={{fontSize:30, textAlign:'center', paddingBottom:20}}>Picker (select)</Text>
             <Picker value={this.state.v0}
                 placeholder="Select an Item"
-                placeholderColor="#999"
+                placeholderColor="#666"
                 items={items}
-                // call the function after clicked [Confirm] button
                 onConfirm={(selectedVal, selectedIdx, selectedItem) => {
                     this.setState({
                         v0: selectedVal
@@ -50,7 +63,7 @@ class App extends React.Component {
             <View style={{paddingTop:28, paddingBottom:10}}><Text style={{textAlign:'center'}}>Custom Head</Text></View>
             <Picker value={this.state.v1}
                 items={items}
-                head={function() { // custom head
+                head={function() {
                     return <View style={{backgroundColor:'yellow', flexDirection:'row', justifyContent:'center', alignItems:'center', paddingVertical:18}}>
                         <Text>CustomHead</Text>
                         <Button title="确定" onPress={() => {
@@ -62,10 +75,39 @@ class App extends React.Component {
                         }}/>
                     </View>;
                 }}
-                // call the function after clicked [Confirm] button
                 onConfirm={(selectedVal, selectedIdx, selectedItem) => {
                     this.setState({
                         v1: selectedVal
+                    });
+                }}
+            />
+
+            <View style={{paddingTop:28, paddingBottom:10}}><Text style={{textAlign:'center'}}>Custom Input & Item</Text></View>
+            <Picker value={this.state.v2}
+                items={imgItems}
+                itemStyle={{
+                    height: 88 // set height of per PickerItem. 
+                }}
+                input={() => { // customize input.
+                    return <View style={{alignItems:'center'}}>
+                        <View style={{backgroundColor:'#282828', justifyContent:'center', alignItems:'center', padding:0, borderRadius:6, borderWidth:1, borderColor:'#111', width:60, height:60}}>
+                            {
+                                this.state.v2 >= 0
+                                &&
+                                <Image source={imgItems[this.state.v2].img} resizeMode="center"/>
+                                ||
+                                <Text>Select</Text> // if nothing is selected
+                            }
+                            <Image/>
+                        </View>
+                    </View>;
+                }}
+                item={(item) => { // customize Picker Item. param [ item ] is a item of items
+                    return <Image source={item.img} resizeMode="cover"/>;
+                }}
+                onConfirm={(selectedVal, selectedIdx, selectedItem) => {
+                    this.setState({
+                        v2: selectedVal
                     });
                 }}
             />
