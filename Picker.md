@@ -84,7 +84,13 @@ export default App;
 `String`. text on [ ConfirmButton ]. default value: 'Confirm' .
 
 ### head
-`Component or Function`. custom [ Head ] .
+`Component or Function`. customize [ Head ] .
+
+### input
+`Component or Function`. customize [ Input ] .
+
+### item
+`Component or Function`. customize [ Picker Item ] .
 
 ### items
 `Array`. The items for the component to render. Each item should be in the following format: `{ label: 'Javascript', value: 0 }` .
