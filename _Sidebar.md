@@ -4,6 +4,8 @@
 
 **[Toast](https://github.com/caoyongfeng0214/rn-overlay/wiki/Toast)**
 
+**[Picker](https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker)**
+
 ---
 
 **[Demo Source Code](https://github.com/caoyongfeng0214/rn-overlay/wiki/Demo-Source-Code)**
