@@ -1,4 +1,4 @@
-**[Home](https://github.com/caoyongfeng0214/rn-overlay/wiki)**
+**[Home](https://github.com/caoyongfeng0214/rn-overlay)**
 
 **[Overlay](https://github.com/caoyongfeng0214/rn-overlay#usage)**
 
