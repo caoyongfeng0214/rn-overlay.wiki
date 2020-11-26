@@ -2,7 +2,7 @@ Picker (select) component for React Native. (Android & iOS)
 
 Demo:
 
-![react native picker demo select](https://user-images.githubusercontent.com/14923844/100311069-ce4d7400-2fe9-11eb-8144-73738ea3fdb1.gif)
+![react native picker demo select](https://user-images.githubusercontent.com/14923844/100351038-c1e70c80-3025-11eb-87c8-385e017b01f3.gif)
 
 [Demo Source Code](https://github.com/caoyongfeng0214/rn-overlay/wiki/Demo:-Picker)
 
