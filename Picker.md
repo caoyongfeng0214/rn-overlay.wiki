@@ -68,6 +68,9 @@ export default App;
 **inputStyle**、**itemStyle**、**itemTextStyle**、**containerStyle**、**headStyle**、**closeTextStyle**、**confirmTextStyle**、**focusBoxBorderColor** 。
 ![react native picker Style](https://user-images.githubusercontent.com/14923844/100324692-8e46bb00-3002-11eb-9bc3-5ad53bf94632.png)
 
+**splitColor**、**titleStyle**、**items.columns[X].titleStyle**、**items.columns[X].style** 。
+![react native picker Style](https://user-images.githubusercontent.com/14923844/100462561-68eea580-3105-11eb-98e0-632c0895ee1c.png)
+
 ### placeholder
 `String`. display some text when not any item be selected.
 
@@ -93,7 +96,23 @@ export default App;
 `Component or Function`. customize [ Picker Item ] .
 
 ### items
-`Array`. The items for the component to render. Each item should be in the following format: `{ label: 'Javascript', value: 0 }` .
+`Array or Object`. The items for the component to render.
+
+item of `Array` format: `{ label: 'Javascript', value: 0 }` .
+
+`Object` format:
+```js
+{
+    columns: [
+        {
+            title: '',  // title of the Column. optional
+            titleStyle: { }, // optional. it will overwrite props.titleStyle
+            style: { }, // optional
+            items: [ { label: 'Javascript', value: 0 } ]
+        }
+    ]
+}
+```
 
 ### onShow
 `Function`. callback triggered right after the shown of the picker.
