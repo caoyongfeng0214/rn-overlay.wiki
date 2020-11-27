@@ -15,7 +15,9 @@ class App extends React.Component {
         this.state = {
             v0: -1,
             v1: 5,
-            v2: 2
+            v2: 2,
+            v3: [-1, -1, -1],
+            v4: [4, 7, 1]
         };
     }
 
@@ -86,9 +88,9 @@ class App extends React.Component {
             <Picker value={this.state.v2}
                 items={imgItems}
                 itemStyle={{
-                    height: 88 // set height of per PickerItem. 
+                    height: 88 // set height of per PickerItem
                 }}
-                input={() => { // customize input.
+                input={() => { // customize input
                     return <View style={{alignItems:'center'}}>
                         <View style={{backgroundColor:'#282828', justifyContent:'center', alignItems:'center', padding:0, borderRadius:6, borderWidth:1, borderColor:'#111', width:60, height:60}}>
                             {
@@ -96,18 +98,75 @@ class App extends React.Component {
                                 &&
                                 <Image source={imgItems[this.state.v2].img} resizeMode="center"/>
                                 ||
-                                <Text>Select</Text> // if nothing is selected
+                                <Text>Select</Text>
                             }
                             <Image/>
                         </View>
                     </View>;
                 }}
-                item={(item) => { // customize Picker Item. param [ item ] is a item of items
+                item={(item) => { // customize PickerItem
                     return <Image source={item.img} resizeMode="cover"/>;
                 }}
                 onConfirm={(selectedVal, selectedIdx, selectedItem) => {
                     this.setState({
                         v2: selectedVal
+                    });
+                }}
+            />
+
+            <View style={{paddingTop:28, paddingBottom:10}}><Text style={{textAlign:'center'}}>Multi Columns</Text></View>
+            <Picker value={this.state.v3}
+                placeholder='Select Items'
+                placeholderColor='#666'
+                items={{
+                    columns: [
+                        {
+                            items: items
+                        },
+                        {
+                            items: items
+                        },
+                        {
+                            items: items
+                        }
+                    ]
+                }}
+                onConfirm={(selectedVals, selectedIdxs, selectedItems) => {
+                    this.setState({
+                        v3: selectedVals
+                    });
+                }}
+            />
+
+            <View style={{paddingTop:28, paddingBottom:10}}><Text style={{textAlign:'center'}}>Multi Columns & ColumnTitle</Text></View>
+            <Picker value={this.state.v4}
+                placeholder='Select Items'
+                placeholderColor='#666'
+                items={{
+                    columns: [
+                        {
+                            title: 'Column0',
+                            titleStyle: {
+                                backgroundColor: '#000'
+                            },
+                            style: {
+                                backgroundColor: '#111'
+                            },
+                            items: items
+                        },
+                        {
+                            title: 'Column1',
+                            items: items
+                        },
+                        {
+                            title: 'Columnd2',
+                            items: items
+                        }
+                    ]
+                }}
+                onConfirm={(selectedVals, selectedIdxs, selectedItems) => {
+                    this.setState({
+                        v4: selectedVals
                     });
                 }}
             />
