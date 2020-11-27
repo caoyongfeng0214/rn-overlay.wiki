@@ -1,6 +1,6 @@
 Picker component for React Native. (Android & iOS)
 
-![react native picker demo select](https://user-images.githubusercontent.com/14923844/100351944-37071180-3027-11eb-80ea-312228f480b2.gif)
+![react native picker demo select](https://user-images.githubusercontent.com/14923844/100457223-9e42c580-30fc-11eb-9f96-5445ced8ff44.gif)
 
 ```js
 import React from 'react';
