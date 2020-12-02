@@ -42,6 +42,32 @@ class App extends React.Component {
 export default App;
 ```
 
+# Enums
+
+### Mode
+
+values:
+
+* YM
+* YMD (default value)
+* YMDh
+* YMDhm
+* YMDhms
+* hm
+* hms
+
+**Y**: Year
+
+**M**: Month
+
+**D**: Date
+
+**h**: hour
+
+**m**: minute
+
+**s**: second
+
 # Props
 
 ### some styles
@@ -67,6 +93,9 @@ refer: [https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles](h
 
 ### input
 `Component or Function`. customize [ Input ] .
+
+### mode
+`DateTime.Mode Enum`.
 
 ### onShow
 `Function`. callback triggered right after the shown of the picker.
