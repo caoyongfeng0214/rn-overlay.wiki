@@ -84,7 +84,7 @@ e.g.
 
 if value of `mode` is `DateTime.Mode.YMD`, and value of `value` is `[2020, 3, 20]`, then the `value` means _March 20, 2020_ .
 
-**NOTE: ** value of month starts from 1, not from 0 .
+**NOTE:** value of month starts from 1, not from 0 .
 
 ### min
 `Object`. Minimum value.
