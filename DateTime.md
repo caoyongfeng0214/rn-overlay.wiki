@@ -74,8 +74,15 @@ refer: [https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles](h
 ### placeholderColor
 `String`. font color of placeholder.
 
+### mode
+`DateTime.Mode Enum`. default value: `DateTime.Mode.YMD` .
+
 ### value
-`Array`. value of the selected item.
+`Array`. value of the selected item. each item in the array corresponds to the meaning of each letter in the `props.mode` .
+
+e.g.
+
+if value of `mode` is `DateTime.Mode.YMD`, and value of `value` is `[2020, 3, 20]`, then the `value` means _March 20, 2020_ .
 
 ### min
 `Object`. Minimum value.
@@ -121,9 +128,6 @@ format:
 
 ### input
 `Component or Function`. customize [ Input ] .
-
-### mode
-`DateTime.Mode Enum`.
 
 ### onShow
 `Function`. callback triggered right after the shown of the picker.
