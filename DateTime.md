@@ -45,7 +45,7 @@ export default App;
 # Props
 
 ### some styles
-refer:[https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles](https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles)
+refer: [https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles](https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles)
 
 ### placeholder
 `String`. display some text when not any item be selected.
