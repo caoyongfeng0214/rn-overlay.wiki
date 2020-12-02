@@ -56,16 +56,11 @@ values:
 * hm
 * hms
 
-**Y**: Year
-
-**M**: Month
-
-**D**: Date
-
-**h**: hour
-
-**m**: minute
-
+**Y**: Year；
+**M**: Month；
+**D**: Date；
+**h**: hour；
+**m**: minute；
 **s**: second
 
 # Props
