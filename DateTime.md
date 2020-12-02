@@ -77,6 +77,39 @@ refer: [https://github.com/caoyongfeng0214/rn-overlay/wiki/Picker#some-styles](h
 ### value
 `Array`. value of the selected item.
 
+### min
+`Object`. Minimum value.
+
+format:
+```js
+{
+    Y: 2020,
+    M: 3, // NOTE: value of month starts from 1, not from 0
+    D: 20,
+    h: 15,
+    m: 50,
+    s: 30
+}
+```
+
+### max
+`Object`. Max value.
+
+format:
+```js
+{
+    Y: 2020,
+    M: 3, // NOTE: value of month starts from 1, not from 0
+    D: 20,
+    h: 15,
+    m: 50,
+    s: 30
+}
+```
+
+### titles
+`Array`. titles of Columns.
+
 ### closeText
 `String`. text on [ CloseButton ]. default value: 'Close' .
 
